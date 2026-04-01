@@ -116,3 +116,9 @@ export BRIEFING_LANG="en"                              # en, de, fr, es, ...
 ## 📄 License
 
 MIT — Built by [LIMITLESS Automation](https://limitless-automation.com)
+
+## 🚀 Get Pro
+
+Free tier available on [MCPize](https://mcpize.com/mcp/morning-briefing) — 50 requests/month, no credit card needed. Upgrade to Pro for unlimited daily briefings.
+
+[![Available on MCPize](https://img.shields.io/badge/MCPize-Available-purple)](https://mcpize.com/mcp/morning-briefing)
